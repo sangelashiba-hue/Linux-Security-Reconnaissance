@@ -1,7 +1,7 @@
 # Reconnaissance
 
 ## Introduction
-Reconnaissance is the process of collecting information about a target system before security testing.
+Reconnaissance is the process of collecting information about a target before security testing.
 
 ## Types of Reconnaissance
 
@@ -24,11 +24,19 @@ Examples:
 ## DNS Information
 DNS (Domain Name System) converts domain names into IP addresses.
 
+Common DNS record types:
+- A Record
+- AAAA Record
+- MX Record
+- NS Record
+
 ## Network Enumeration
+Network enumeration identifies devices, open ports, and services on an authorized network.
 
-Network enumeration is the process of identifying devices, open ports, and services on an authorized network.
+It helps security professionals understand network structure and identify potential risks.
 
-It helps security professionals understand network structure and identify potential security risks.
+## Safety
+Active reconnaissance must only be performed on systems where permission has been granted.
 
 ## Conclusion
 Reconnaissance helps security professionals understand potential risks and prepare for authorized security assessments.
