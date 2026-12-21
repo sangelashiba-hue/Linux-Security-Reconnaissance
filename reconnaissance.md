@@ -24,5 +24,11 @@ Examples:
 ## DNS Information
 DNS (Domain Name System) converts domain names into IP addresses.
 
+## Network Enumeration
+
+Network enumeration is the process of identifying devices, open ports, and services on an authorized network.
+
+It helps security professionals understand network structure and identify potential security risks.
+
 ## Conclusion
 Reconnaissance helps security professionals understand potential risks and prepare for authorized security assessments.
