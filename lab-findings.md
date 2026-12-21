@@ -1,21 +1,46 @@
 # Controlled Reconnaissance Lab
 
-## Objective
-To understand basic reconnaissance and security tool usage in a controlled lab environment.
+## 1. Lab Objective
+To understand basic Linux operations, reconnaissance concepts, and cybersecurity tools in a controlled learning environment.
 
-## Lab Environment
-- Operating System: Linux
-- Target: Localhost (127.0.0.1)
-- Tools: Nmap and Wireshark
+## 2. Lab Environment
+- Platform: LabEx Online Linux Terminal
+- Environment: Ubuntu Linux
+- Repository: GitHub
+- Purpose: Educational practice
 
-## Activities
-1. Practised basic Linux commands.
-2. Learned about IP addresses and DNS.
-3. Explored network scanning concepts.
-4. Studied network traffic analysis.
+## 3. Activities Performed
 
-## Findings
-This lab helped me understand basic reconnaissance concepts and the importance of performing security testing only with proper authorization.
+### Linux Practice
+Practised the following commands:
+- echo
+- pwd
+- ls
+- mkdir
 
-## Conclusion
-The practical activities improved my understanding of Linux, networking, and cybersecurity tools.
+### Reconnaissance Learning
+Studied:
+- Passive reconnaissance
+- Active reconnaissance
+- DNS information
+- Network enumeration
+
+### Security Tools Studied
+- Nmap
+- Wireshark
+- Burp Suite
+- OWASP ZAP
+
+## 4. Findings and Observations
+- Linux commands help manage files and directories.
+- File permissions control access to resources.
+- Reconnaissance helps gather information about systems.
+- DNS connects domain names with IP addresses.
+- Security tools help analyze networks and applications.
+
+Note: The security tools were studied as part of the learning activity; practical testing with these tools has not yet been performed.
+
+## 5. Conclusion
+This lab provided an introduction to Linux fundamentals, reconnaissance techniques, and essential cybersecurity tools.
+
+Further hands-on practice will help improve my cybersecurity knowledge and technical skills.
