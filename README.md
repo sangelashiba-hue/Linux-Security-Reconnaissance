@@ -1,24 +1,32 @@
 # Linux Security & Reconnaissance
 
 ## About
-This project focuses on learning Linux fundamentals, essential security tools, and basic reconnaissance techniques.
+This project is part of my Cybersecurity & Ethical Hacking Internship at Codomax Digital Solutions.
+
+It focuses on Linux fundamentals, cybersecurity tools, and basic reconnaissance concepts.
 
 ## Learning Objectives
-- Understand Linux files and directories.
-- Learn file permissions, users, and processes.
+- Understand Linux commands and file management.
+- Learn file permissions, users, and groups.
 - Understand passive and active reconnaissance.
-- Explore DNS and domain information gathering.
-- Learn basic usage of Nmap, Wireshark, Burp Suite, and OWASP ZAP.
+- Explore essential cybersecurity tools.
+- Learn basic network security concepts.
 
-## Tools
-- Linux
+## Project Files
+- linux-fundamentals.md
+- reconnaissance.md
+- security-tools.md
+- lab-findings.md
+
+## Tools Covered
+- Linux Terminal
 - Nmap
 - Wireshark
 - Burp Suite
 - OWASP ZAP
 
-## Project Status
-In Progress
+## Learning Outcome
+This project helped me understand basic Linux operations, network reconnaissance, and essential cybersecurity concepts.
 
-## Author
-Cybersecurity & Ethical Hacking Intern
+## Disclaimer
+All security testing activities should be performed only in authorized lab environments.
